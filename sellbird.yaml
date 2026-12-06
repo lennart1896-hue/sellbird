@@ -28,20 +28,24 @@ product:
     meeting_owner: ""              # Who takes the meeting (name or role)
 
 icp:
+  # Companies running at least 3 diesel vehicles that need a fuel card.
+  # OpenStreetMap can't see fleet size: check the 3+ diesel vehicles on contact.
   industries:
-    - "SaaS"
-    - "Marketing Agency"
-  company_size: "10-200 employees"
+    - "roofer"
+    - "plumber"
+    - "HVAC contractor"
+    - "electrician"
+    - "building contractor"
+    - "landscaping"
+  company_size: "3+ diesel vehicles"
   titles:
-    - "VP Marketing"
-    - "Head of Growth"
-    - "CMO"
-    - "Director of Marketing"
+    - "Geschäftsführer"
+    - "Inhaber"
+    - "Fuhrparkleiter"
   geography:
-    - "United States"
-  # Roles that signal a company is in-market RIGHT NOW (a company hiring a
-  # "Head of Growth" is shopping for growth tooling). Used for careers-page
-  # scanning and job-board discovery. Empty = fall back to titles above.
+    - "Osnabrück, Germany"
+  geo_coordinates:
+    "Osnabrück, Germany": "52.2799,8.0472,50"
   hiring_signals: []
 
 channels:
