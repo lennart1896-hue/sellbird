@@ -29,14 +29,11 @@ product:
 
 icp:
   # Companies running at least 3 diesel vehicles that need a fuel card.
-  # OpenStreetMap can't see fleet size: check the 3+ diesel vehicles on contact.
+  # Logistics, wholesale and freight forwarders. OpenStreetMap can't see fleet size: check the 3+ diesel vehicles on contact.
   industries:
-    - "roofer"
-    - "plumber"
-    - "HVAC contractor"
-    - "electrician"
-    - "building contractor"
-    - "landscaping"
+    - "logistics"
+    - "wholesale"
+    - "freight forwarder"
   company_size: "3+ diesel vehicles"
   titles:
     - "Geschäftsführer"

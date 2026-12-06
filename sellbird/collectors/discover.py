@@ -1090,6 +1090,9 @@ class OpenStreetMap(DiscoveryProvider):
 
     # A friendly term maps to the OSM tags that actually carry those businesses.
     TAG_MAP = {
+        "freight": ['office=logistics', 'office=freight_forwarder'],
+        "logistic": ['office=logistics', 'industrial=logistics'],
+        "wholesale": ['shop=wholesale', 'office=wholesale'],
         "roof": ['craft=roofer', 'shop=roofing'],
         "plumb": ['craft=plumber'],
         "hvac": ['craft=hvac'],
